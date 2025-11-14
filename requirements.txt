@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+mcp[cli]
+requests
+sqlalchemy
+google-generativeai
+python-dotenv
+langchain
+langgraph
+langchain-google-genai
+streamlit
+httpx
